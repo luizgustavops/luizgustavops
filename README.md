@@ -2,7 +2,7 @@
   <img src="https://github.com/luizgustavops/luizgustavops/raw/main/resources/matrix-online.gif">
 </p>
 
-## Hi there 👋
+## Hi there, I'm Luiz Gustavo 👋
 
 <!--
 **luizgustavops/luizgustavops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
