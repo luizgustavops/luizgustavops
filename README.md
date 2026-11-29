@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/luizgustavops/luizgustavops/raw/main/resources/matrix.gif">
+  <img src="https://github.com/luizgustavops/luizgustavops/raw/main/resources/matrix-online.gif">
 </p>
 
 ## Hi there, I'm Luiz Gustavo 👋
